@@ -2,7 +2,7 @@
 all: build push
 
 .PHONY: build
-build:
+build: .env
 	docker build . -t imgreg.chemserv.scc.kit.edu/chemotion-web/front:latest
 
 .PHONY: push
