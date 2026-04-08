@@ -21,7 +21,7 @@
         ]
       }
     ],
-    "buttonUrl": "https://chemotion.net/docs/eln/devices",
+    "buttonUrl": "{process.env.HOMEPAGE_URL}/docs/eln/devices",
     "buttonText": "Explore",
     "image": []
   },

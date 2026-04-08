@@ -1,4 +1,8 @@
-node_modules
-npm-debug.log
-.next
 .git
+.next
+.editorconfig
+npm-debug.log
+node_modules
+Dockerfile
+Makefile
+public/docs

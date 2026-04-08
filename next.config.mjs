@@ -12,10 +12,6 @@ const nextConfig = {
       },
       {
         protocol: 'https',
-        hostname: 'back.website.chemdev.scc.kit.edu'
-      },
-      {
-        protocol: 'https',
         hostname: 'img.youtube.com'
       }
     ],
@@ -27,16 +23,6 @@ const nextConfig = {
     contentDispositionType: 'attachment',
     contentSecurityPolicy: "default-src 'self'; script-src 'none'; sandbox;"
   },
-
-  // async redirects() {
-  //   return [
-  //     {
-  //       source: '/docs/:path*',
-  //       destination: 'https://docs.chemotion.net/:path*',
-  //       permanent: true
-  //     }
-  //   ];
-  // },
 
   compress: true,
   reactStrictMode: true
