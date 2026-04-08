@@ -10,6 +10,3 @@ This website is designed to deliver detailed information about Chemotion. It int
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
-## Contact
-
-- Mostafa Mekky - [mekky@kit.edu](mailto:mekky@kit.edu)

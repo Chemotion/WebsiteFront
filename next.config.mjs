@@ -8,11 +8,7 @@ const nextConfig = {
       },
       {
         protocol: 'https',
-        hostname: 'cms.chemotion.net'
-      },
-      {
-        protocol: 'https',
-        hostname: 'cms.web123.chemotion.scc.kit.edu'
+        hostname: 'back.chemotion.net'
       },
       {
         protocol: 'https',
@@ -26,16 +22,6 @@ const nextConfig = {
     dangerouslyAllowSVG: true,
     contentDispositionType: 'attachment',
     contentSecurityPolicy: "default-src 'self'; script-src 'none'; sandbox;"
-  },
-
-  async redirects() {
-    return [
-      {
-        source: '/docs/:path*',
-        destination: 'https://docs.chemotion.net/:path*',
-        permanent: true
-      }
-    ];
   },
 
   compress: true,
