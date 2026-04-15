@@ -17,8 +17,8 @@ export default function RepositorySection() {
       headingAria="Chemotion Repository Heading"
       buttonAria="Explore the Chemotion Repository documentation"
       featuresAria="Repository features"
-      borderClass="border-gray-700"
-      bgClass="bg-gray-700"
+      borderClass="border-[#2495cf]"
+      bgClass="bg-[#2495cf]"
       leftSideClass=""
     />
   );

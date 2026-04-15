@@ -9,5 +9,5 @@ export default function RepositoryHero() {
     fallbackKey: 'repositorySection'
   });
 
-  return <SubHero sectionId="repository" textClass="text-gray-800" content={content} isLoading={isLoading} />;
+  return <SubHero sectionId="repository" textClass="text-[#2495cf]" content={content} isLoading={isLoading} />;
 }

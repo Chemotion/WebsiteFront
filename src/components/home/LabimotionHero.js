@@ -9,5 +9,5 @@ export default function LabimotionHero() {
     fallbackKey: 'labimotionSection'
   });
 
-  return <SubHero sectionId="labimotion" textClass="text-[#e63946]" content={content} isLoading={isLoading} />;
+  return <SubHero sectionId="labimotion" textClass="text-[#2495cf]" content={content} isLoading={isLoading} />;
 }
