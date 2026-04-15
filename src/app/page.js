@@ -28,7 +28,6 @@ export default function Home() {
       <LabimotionSection />
       <RepositoryHero />
       <RepositorySection />
-      <Diagram />
       <PlausibleProvider src="https://track.chemserv.scc.kit.edu/js/pa-HEU91E3y1mIazSfZaa0F6.js"></PlausibleProvider>
     </>
   );

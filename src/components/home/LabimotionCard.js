@@ -17,8 +17,8 @@ export default function LabimotionSection() {
       headingAria="LabIMotion Heading"
       buttonAria="Explore LabIMotion documentation"
       featuresAria="LabIMotion features"
-      borderClass="border-[#e63946]"
-      bgClass="bg-[#e63946]"
+      borderClass="border-[#2495cf]"
+      bgClass="bg-[#2495cf]"
       leftSideClass=""
     />
   );
